@@ -13,6 +13,7 @@ Quickstart
    - Linux: use your distro package manager, e.g. `sudo apt install ffmpeg`.
    - macOS: `brew install ffmpeg` (Homebrew).
    - Windows: download from https://ffmpeg.org/ or use a package manager like choco/scoop.
+   - Termux (Android): `pkg install ffmpeg python` (Termux package manager).
 
 2. Run the installer to create a virtual environment and install Python dependencies (recommended):
 
@@ -26,12 +27,13 @@ Quickstart
 
    Or, if you used the installer and activated the `.venv`:
 
-   .venv/bin/python audio.py    # Linux/macOS
+   .venv/bin/python audio.py    # Linux/macOS/Termux
    .venv\Scripts\python.exe audio.py  # Windows
 
 Notes
 - ffmpeg must be installed and on PATH for audio extraction/conversion.
 - If `mutagen` is not installed, the script will still run but HQ art/lyrics embedding will be disabled.
+- Termux: Downloaded audio files are typically saved to `/data/data/com.termux/files/home/` or the storage directory `/sdcard/` depending on permissions. Use file managers or the `ls` command to locate them.
 
 Files added in this repository root
 - audio.py (main interactive script)
