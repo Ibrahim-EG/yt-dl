@@ -1,0 +1,5 @@
+# Minimal runtime dependencies
+yt-dlp>=2024.01.0
+mutagen>=1.45.1
+# Optional (improves UX, not required)
+rich>=13.0.0
