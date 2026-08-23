@@ -45,6 +45,3 @@ Files added in this repository root
 Troubleshooting
 - If metadata/lyrics lookups fail silently, run with `--debug` to see network timeouts/HTTP errors.
 - If cover art doesn't embed, ensure `mutagen` is installed and the format supports embedding.
-
-Contributing
-Feel free to open issues or pull requests. Keep network calls limited to avoid accidental rate limits.
